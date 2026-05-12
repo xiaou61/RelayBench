@@ -1,0 +1,17 @@
+node_modules/
+.next/
+out/
+
+data/*.json
+!data/.gitkeep
+
+dev-server.log
+dev-server.err
+tsconfig.tsbuildinfo
+
+.tmp-sub2api/
+
+task_plan.md
+findings.md
+progress.md
+项目方案.md
